@@ -29,6 +29,7 @@ import { cleanTypes, lowestPackagePrice, packages, propertySizes } from './prici
 import { getServiceContent } from './services-content.js';
 import { AREAS_HUB_PATH, areaPath, areas, getArea } from './areas.js';
 import { GUIDES_PATH, getGuide, guidePath, guides } from './guides.js';
+import { HOW_IT_WORKS_PATH, WHY_PATH, howItWorksPage, whyPage } from './trust.js';
 
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const BUSINESS_ID = `${SITE_URL}/#business`;
@@ -467,6 +468,52 @@ export function areasIndexGraph() {
       },
     ],
   };
+}
+
+/* ---------------- How it works / Why Quick Clean ---------------- */
+
+function simplePageGraph({ path, name, description, crumb, faqs }) {
+  const url = `${SITE_URL}${path}`;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': `${url}/#webpage`,
+        url,
+        name,
+        description,
+        isPartOf: { '@id': SITE_ID },
+        about: { '@id': BUSINESS_ID },
+        breadcrumb: { '@id': `${url}/#breadcrumb` },
+        inLanguage: 'en-AE',
+      },
+      breadcrumbList(`${url}/#breadcrumb`, [
+        { name: 'Home', url: SITE_URL },
+        { name: crumb, url },
+      ]),
+      ...(faqs ? [faqPage(`${url}/#faq`, faqs)] : []),
+    ],
+  };
+}
+
+export function howItWorksPageGraph() {
+  return simplePageGraph({
+    path: HOW_IT_WORKS_PATH,
+    name: howItWorksPage.title,
+    description: howItWorksPage.metaDescription,
+    crumb: 'How it works',
+    faqs: howItWorksPage.faqs,
+  });
+}
+
+export function whyPageGraph() {
+  return simplePageGraph({
+    path: WHY_PATH,
+    name: whyPage.title,
+    description: whyPage.metaDescription,
+    crumb: 'Why Quick Clean',
+  });
 }
 
 /* ---------------- Guides ---------------- */

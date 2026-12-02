@@ -20,7 +20,7 @@ import JsonLd from './components/seo/JsonLd';
 import GuideCards from './components/GuideCards';
 import { ArrowRight } from './components/icons';
 import { GUIDES_PATH, guides } from './lib/guides';
-import { WhoWeServe } from './components/TrustSections';
+import { HowWeWork, WhoWeServe } from './components/TrustSections';
 
 export default function Home() {
   return (
@@ -30,6 +30,7 @@ export default function Home() {
       <main>
         <Hero />
         <WhoWeServe />
+        <HowWeWork />
         <TrustBar />
         <Stats />
         <Services />
