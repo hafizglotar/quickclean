@@ -42,11 +42,11 @@ Premium: the full service, with linens, laundry, supplies and amenities provided
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Other services:
-- Holiday home and Airbnb cleaning — from AED 200
+- Holiday home and Airbnb cleaning — starting from AED 200
 - Deep cleaning — custom quote
 - Move in / move out cleaning — custom quote
-- Carpet & upholstery cleaning — from AED 89
-- Window & glass cleaning — from AED 69
+- Carpet & upholstery cleaning — starting from AED 89
+- Window & glass cleaning — starting from AED 69
 - Office & commercial cleaning — custom quote
 
 The instant price checker on the home page prices a home by property type, bedrooms and
@@ -171,7 +171,7 @@ Our price list is published on this site for every home size, from a studio to a
 ## Services
 ### Residential Cleaning in Dubai
 URL: https://www.quickclean.ae/services/residential-cleaning
-Starting price: from AED 200
+Starting price: starting from AED 200
 Availability: Same-day & next-day slots
 Last updated: 2026-10-25
 
@@ -198,7 +198,7 @@ FAQ:
 
 ### Holiday Home and Airbnb Cleaning in Dubai
 URL: https://www.quickclean.ae/services/holiday-home-cleaning
-Starting price: from AED 200
+Starting price: starting from AED 200
 Availability: Same day turnovers between guests
 Last updated: 2026-12-02
 
@@ -309,7 +309,7 @@ FAQ:
 
 ### Carpet & Upholstery Cleaning in Dubai
 URL: https://www.quickclean.ae/services/carpet-upholstery-cleaning
-Starting price: from AED 89
+Starting price: starting from AED 89
 Availability: Dries in a few hours
 Last updated: 2026-10-25
 
@@ -336,7 +336,7 @@ FAQ:
 
 ### Window & Glass Cleaning in Dubai
 URL: https://www.quickclean.ae/services/window-glass-cleaning
-Starting price: from AED 69
+Starting price: starting from AED 69
 Availability: Quick, often same-week
 Last updated: 2026-10-25
 
@@ -390,13 +390,13 @@ Prices in Dubai Marina (AED, per visit, flat rate by property size):
 | 4 BR Apt or Penthouse | AED 450 | AED 600 | AED 700 |
 
 Services available in Dubai Marina:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Dubai Marina? It is a flat rate by apartment size, and the table on this page shows every rate. You choose the Basic, Standard or Premium plan and you see the full price before you book. Nothing is charged by the hour.
@@ -433,13 +433,13 @@ Prices in Downtown Dubai (AED, per visit, flat rate by property size):
 | 4 BR Apt or Penthouse | AED 450 | AED 600 | AED 700 |
 
 Services available in Downtown Dubai:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Downtown Dubai? It is a flat rate by apartment size, shown in the table on this page for each plan. The price is confirmed before you book and there are no hourly charges.
@@ -480,13 +480,13 @@ Prices in JVC (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in JVC:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in JVC? It is a flat rate by home size, from a studio apartment to a large villa. The table on this page shows the rate for each plan, and you see your price before you book.
@@ -522,13 +522,13 @@ Prices in Business Bay (AED, per visit, flat rate by property size):
 | 3 BR Apartment | AED 400 | AED 500 | AED 550 |
 
 Services available in Business Bay:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does apartment cleaning cost in Business Bay? It is a flat rate by apartment size, shown in the table on this page for each plan. You see the full price before you book and nothing is charged by the hour.
@@ -569,13 +569,13 @@ Prices in Sharjah (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Sharjah:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Sharjah? It is a flat rate by home size, from a studio apartment to a six bedroom villa. The table on this page shows every rate, and there is no travel charge for Sharjah.
@@ -616,13 +616,13 @@ Prices in Ajman (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Ajman:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Ajman? It is a flat rate by home size, from a studio apartment to a six bedroom villa. The table on this page shows every rate, and the price is confirmed before you book.
@@ -659,13 +659,13 @@ Prices in Dubai South (AED, per visit, flat rate by property size):
 | 5 BR Villa | AED 700 | AED 850 | AED 950 |
 
 Services available in Dubai South:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Dubai South? It is a flat rate by home size, from a studio to a five bedroom villa, and the table on this page shows every rate for the district. There is no travel surcharge for Dubai South. The price is confirmed before you book.
@@ -700,13 +700,13 @@ Prices in Expo City Dubai (AED, per visit, flat rate by property size):
 | 4 BR Apt or Penthouse | AED 450 | AED 600 | AED 700 |
 
 Services available in Expo City Dubai:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does apartment cleaning cost in Expo City Dubai? It is a flat rate by apartment size, and the table on this page shows the rates for the one to four bedroom apartments found in Expo City. There is no travel surcharge. You see the exact price before you confirm the booking.
@@ -742,13 +742,13 @@ Prices in Jebel Ali (AED, per visit, flat rate by property size):
 | 5 BR Villa | AED 700 | AED 850 | AED 950 |
 
 Services available in Jebel Ali:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Jebel Ali? It is a flat rate by home size, whether you are in a studio near the Free Zone or a five bedroom villa in Jebel Ali Village, and the table on this page shows every rate. There is no travel surcharge. The price is confirmed before you book.
@@ -787,13 +787,13 @@ Prices in Al Furjan (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Al Furjan:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Al Furjan? It is a flat rate by home size, from a studio apartment to a six bedroom villa, and the table on this page shows every rate for the area. There is no travel surcharge. You see the exact price before you book.
@@ -827,13 +827,13 @@ Prices in Discovery Gardens (AED, per visit, flat rate by property size):
 | 3 BR Apartment | AED 400 | AED 500 | AED 550 |
 
 Services available in Discovery Gardens:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does cleaning cost for a studio or one bedroom in Discovery Gardens? Studios and one bedroom apartments pay the entry rate for the clean type you choose, and the table on this page shows the rates for all the apartment sizes in Discovery Gardens. The price is confirmed before you book.
@@ -872,13 +872,13 @@ Prices in Dubai Investment Park (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Dubai Investment Park:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Dubai Investment Park? It is a flat rate by home size, from a studio near the Market to a six bedroom villa in Green Community, and the table on this page shows every rate. There is no travel surcharge for DIP. The price is confirmed before you book.
@@ -913,13 +913,13 @@ Prices in JLT (AED, per visit, flat rate by property size):
 | 4 BR Apt or Penthouse | AED 450 | AED 600 | AED 700 |
 
 Services available in JLT:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does apartment cleaning cost in JLT? It is a flat rate by apartment size, and the table on this page shows the rates for studios and one to four bedroom apartments in JLT. The price is confirmed before you book, and recurring plans save up to 20 percent per visit.
@@ -957,13 +957,13 @@ Prices in Palm Jumeirah (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Palm Jumeirah:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost on Palm Jumeirah? It is a flat rate by home size, from a one bedroom Shoreline apartment to a six bedroom villa on a frond, and the table on this page shows every rate. The largest Signature Villas are quoted after a quick call. There is no surcharge for the Palm.
@@ -1002,13 +1002,13 @@ Prices in Dubai Sports City (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Dubai Sports City:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Dubai Sports City? It is a flat rate by home size, from a studio in one of the towers to a six bedroom villa in Victory Heights, and the table on this page shows every rate. There is no travel surcharge. The price is confirmed before you book.
@@ -1045,13 +1045,13 @@ Prices in Motor City (AED, per visit, flat rate by property size):
 | 5 BR Villa | AED 700 | AED 850 | AED 950 |
 
 Services available in Motor City:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Motor City? It is a flat rate by home size, from a studio in Uptown to a five bedroom villa in Green Community, and the table on this page shows every rate. There is no travel surcharge. The price is confirmed before you book.
@@ -1086,13 +1086,13 @@ Prices in Arabian Ranches (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Arabian Ranches:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does villa cleaning cost in Arabian Ranches? It is a flat rate by villa size, from a two bedroom townhouse to a six bedroom villa, and the table on this page shows every rate. Larger homes are quoted after a quick call. There is no travel surcharge for the Ranches.
@@ -1131,13 +1131,13 @@ Prices in Damac Hills (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Damac Hills:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Damac Hills? It is a flat rate by home size, from a studio in Golf Town to a six bedroom villa, and the table on this page shows every rate. There is no travel surcharge for Damac Hills or Damac Hills 2. The price is confirmed before you book.
@@ -1176,13 +1176,13 @@ Prices in Dubai Hills Estate (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Dubai Hills Estate:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Dubai Hills Estate? It is a flat rate by home size, from a studio in Park Heights to a six bedroom villa by the course, and the table on this page shows every rate. Larger villas are quoted after a quick call. The price is confirmed before you book.
@@ -1219,13 +1219,13 @@ Prices in Mudon (AED, per visit, flat rate by property size):
 | 5 BR Villa | AED 700 | AED 850 | AED 950 |
 
 Services available in Mudon:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Mudon? It is a flat rate by home size, from a one bedroom apartment in Mudon Views to a five bedroom villa, and the table on this page shows every rate. There is no travel surcharge. The price is confirmed before you book.
@@ -1261,13 +1261,13 @@ Prices in Town Square (AED, per visit, flat rate by property size):
 | 4 BR Villa | AED 600 | AED 750 | AED 850 |
 
 Services available in Town Square:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Town Square? It is a flat rate by home size, from a studio to a four bedroom townhouse, and the table on this page shows every rate for Town Square. There is no travel surcharge. The price is confirmed before you book.
@@ -1303,13 +1303,13 @@ Prices in Emirates Hills (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Emirates Hills:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does villa cleaning cost in Emirates Hills? It is a flat rate by the number of bedrooms, shown in the table on this page. For a villa with more than six bedrooms we confirm a fixed price with you before you book.
@@ -1346,13 +1346,13 @@ Prices in Dubai Silicon Oasis (AED, per visit, flat rate by property size):
 | 5 BR Villa | AED 700 | AED 850 | AED 950 |
 
 Services available in Dubai Silicon Oasis:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Dubai Silicon Oasis? It is a flat rate by home size, from a studio to a five bedroom villa in Cedre, and the table on this page shows every rate for DSO. There is no travel surcharge. The price is confirmed before you book.
@@ -1391,13 +1391,13 @@ Prices in Al Barsha (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Al Barsha:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Al Barsha? It is a flat rate by home size, from a studio in Al Barsha 1 to a six bedroom villa in Al Barsha 2 or 3, and the table on this page shows every rate. Larger villas are quoted after a quick call. The price is confirmed before you book.
@@ -1435,13 +1435,13 @@ Prices in Jumeirah and Umm Suqeim (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Jumeirah and Umm Suqeim:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does villa cleaning cost in Jumeirah and Umm Suqeim? It is a flat rate by home size, from a one bedroom apartment to a six bedroom villa, and the table on this page shows every rate. Larger villas are quoted after a quick call. The price is confirmed before you book.
@@ -1480,13 +1480,13 @@ Prices in Mirdif (AED, per visit, flat rate by property size):
 | 6 BR Villa | AED 800 | AED 950 | AED 1050 |
 
 Services available in Mirdif:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does house cleaning cost in Mirdif? It is a flat rate by home size, from a one bedroom apartment in Shorooq to a six bedroom villa, and the table on this page shows every rate for Mirdif. There is no travel surcharge. The price is confirmed before you book.
@@ -1520,13 +1520,13 @@ Prices in Deira and Bur Dubai (AED, per visit, flat rate by property size):
 | 3 BR Apartment | AED 400 | AED 500 | AED 550 |
 
 Services available in Deira and Bur Dubai:
-- Residential Cleaning — from AED 200 — https://www.quickclean.ae/services/residential-cleaning
-- Holiday Home and Airbnb Cleaning — from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
+- Residential Cleaning — starting from AED 200 — https://www.quickclean.ae/services/residential-cleaning
+- Holiday Home and Airbnb Cleaning — starting from AED 200 — https://www.quickclean.ae/services/holiday-home-cleaning
 - Deep Cleaning — custom quote — https://www.quickclean.ae/services/deep-cleaning
 - Move In / Move Out Cleaning — custom quote — https://www.quickclean.ae/services/move-in-move-out-cleaning
 - Office & Commercial Cleaning — custom quote — https://www.quickclean.ae/services/office-commercial-cleaning
-- Carpet & Upholstery Cleaning — from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
-- Window & Glass Cleaning — from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
+- Carpet & Upholstery Cleaning — starting from AED 89 — https://www.quickclean.ae/services/carpet-upholstery-cleaning
+- Window & Glass Cleaning — starting from AED 69 — https://www.quickclean.ae/services/window-glass-cleaning
 
 FAQ:
 - How much does apartment cleaning cost in Deira or Bur Dubai? It is a flat rate by apartment size, from a studio to a three bedroom apartment, and the table on this page shows every rate. There is no surcharge for the old city. The price is confirmed before you book.

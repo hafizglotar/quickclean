@@ -118,8 +118,8 @@ export default async function ServicePage({ params }) {
             <aside className="svc-hero-card">
               <div className="svc-facts">
                 <div className="svc-fact">
-                  <span>Starting price</span>
-                  <strong>{svc.price ? currency.format(svc.price) : 'Custom quote'}</strong>
+                  <span>Price</span>
+                  <strong>{svc.price ? `Starting from ${currency.format(svc.price)}` : 'Custom quote'}</strong>
                 </div>
                 <div className="svc-fact">
                   <span>Availability</span>

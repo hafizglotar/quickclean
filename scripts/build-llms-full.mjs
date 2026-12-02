@@ -64,7 +64,7 @@ function hoursBlock() {
 
 function startingPricesBlock() {
   return priceTable
-    .map((row) => `- ${row.name} — ${row.from ? `from ${fmt(row.from)}` : 'custom quote'}`)
+    .map((row) => `- ${row.name} — ${row.from ? `starting from ${fmt(row.from)}` : 'custom quote'}`)
     .join('\n');
 }
 
@@ -158,7 +158,7 @@ function serviceSection(s) {
   if (!c) return '';
   return `### ${s.name || s.title} in Dubai
 URL: ${serviceUrl(s.slug)}
-Starting price: ${s.price ? `from ${fmt(s.price)}` : 'custom quote'}
+Starting price: ${s.price ? `starting from ${fmt(s.price)}` : 'custom quote'}
 Availability: ${c.turnaround}
 Last updated: ${c.updatedAt}
 
@@ -189,7 +189,7 @@ ${priceMatrix(a.propertySizeKeys)}
 
 Services available in ${a.name}:
 ${services
-  .map((s) => `- ${s.name || s.title} — ${s.price ? `from ${fmt(s.price)}` : 'custom quote'} — ${serviceUrl(s.slug)}`)
+  .map((s) => `- ${s.name || s.title} — ${s.price ? `starting from ${fmt(s.price)}` : 'custom quote'} — ${serviceUrl(s.slug)}`)
   .join('\n')}
 
 FAQ:
@@ -262,7 +262,7 @@ ${priceMatrix()}
 Other services:
 ${priceTable
   .filter((r) => !cleanTypes.some((t) => t.key === r.key))
-  .map((r) => `- ${r.name} — ${r.from ? `from ${fmt(r.from)}` : 'custom quote'}`)
+  .map((r) => `- ${r.name} — ${r.from ? `starting from ${fmt(r.from)}` : 'custom quote'}`)
   .join('\n')}
 
 The instant price checker on the home page prices a home by property type, bedrooms and

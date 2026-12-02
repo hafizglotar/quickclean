@@ -743,3 +743,10 @@ p, blockquote, .section-lead { text-wrap: pretty; }
 /* Two more nav links: tighten the header before it wraps. */
 @media (max-width: 1240px) { .nav { gap: 18px; } .nav a { font-size: .93rem; } .header-phone span { display: none; } }
 @media (max-width: 1040px) { .nav { gap: 13px; } .nav a { font-size: .88rem; } .header-phone { display: none; } }
+
+/* "Starting from" label shown with every price */
+.from-label { display: block; font-size: .72rem; font-weight: 600; letter-spacing: .02em; color: var(--muted); line-height: 1.3; }
+.plan-from { display: block; margin-top: 12px; font-size: .82rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.plan-from + .plan-price { margin-top: 2px; }
+.plan-featured .plan-from { color: #b8d6d2; }
+.price-matrix td.is-featured .from-label { color: inherit; opacity: .75; }

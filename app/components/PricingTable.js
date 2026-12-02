@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { getService } from '../lib/business';
-import { addOnSlugs, cleanTypes, currency, packages, propertySizes } from '../lib/pricing';
+import { addOnSlugs, cleanTypes, currency, packages, propertySizes, STARTING_FROM } from '../lib/pricing';
 import { ArrowRight, Check } from './icons';
 
 /* Full matrix: every clean type priced against every property size.
@@ -32,6 +32,7 @@ export function PricingMatrix({ sizes, caption }) {
                 <th scope="row">{size.label}</th>
                 {cleanTypes.map((t) => (
                   <td key={t.key} className={t.featured ? 'is-featured' : undefined}>
+                    <span className="from-label">{STARTING_FROM}</span>
                     {currency.format(t.prices[i])}
                   </td>
                 ))}
@@ -55,6 +56,7 @@ export function PricingCards({ compact = false }) {
           <h3>{tier.name}</h3>
           <p className="plan-tagline">{tier.tagline}</p>
           <p className="plan-provided">{tier.provided}</p>
+          <span className="plan-from">{STARTING_FROM}</span>
           <div className="plan-price">
             <span>{currency.symbol}</span>
             {tier.from}
@@ -98,7 +100,9 @@ export function PricingAddOns() {
               <strong>{s.title}</strong>
               <span>{s.desc}</span>
             </Link>
-            <span className="addon-price">From {currency.format(s.price)}</span>
+            <span className="addon-price">
+              {STARTING_FROM} {currency.format(s.price)}
+            </span>
           </li>
         ))}
         <li>

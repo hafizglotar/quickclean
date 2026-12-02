@@ -120,9 +120,13 @@ export function servicePrice(slug) {
   return key ? startingPrices[key] : null;
 }
 
-/** "From AED 200" / "Custom quote". */
+/* Every price on the site is shown as a starting price. This is the one
+   label for it, so the wording cannot drift between components. */
+export const STARTING_FROM = 'Starting from';
+
+/** "Starting from AED 200" / "Custom quote". */
 export function fromLabel(price) {
-  return price ? `From ${currency.format(price)}` : 'Custom quote';
+  return price ? `${STARTING_FROM} ${currency.format(price)}` : 'Custom quote';
 }
 
 /** Bedroom range the matrix covers for a property type. */

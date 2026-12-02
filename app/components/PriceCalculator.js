@@ -110,7 +110,10 @@ export default function PriceCalculator() {
       </div>
 
       <div className="qc-total">
-        <span>{size.label}</span>
+        <span>
+          {size.label}
+          <small className="from-label">Starting from</small>
+        </span>
         <strong ref={priceEl}>{currency.format(price)}</strong>
       </div>
 

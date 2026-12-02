@@ -12,7 +12,7 @@
    ============================================================ */
 
 
-import { currency, servicePrice, PRICE_RANGE, startingPrices } from './pricing.js';
+import { currency, servicePrice, PRICE_RANGE, startingPrices, STARTING_FROM } from './pricing.js';
 
 // IMPORTANT: set this to your real domain before launch (no trailing slash).
 export const SITE_URL = 'https://www.quickclean.ae';
@@ -27,9 +27,9 @@ export const SERVICE_AREAS =
 // Currency and every price live in pricing.js — the single source of truth.
 export { currency };
 
-// "From AED 99" / "Custom quote" label for a service.
+// "Starting from AED 99" / "Custom quote" label for a service.
 export function fromLabel(service) {
-  return service.price ? `From ${currency.format(service.price)}` : 'Custom quote';
+  return service.price ? `${STARTING_FROM} ${currency.format(service.price)}` : 'Custom quote';
 }
 
 export const business = {
