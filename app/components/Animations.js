@@ -18,7 +18,7 @@ export default function Animations() {
       const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
      
        tl.from('.hero-cta', { y: 20, opacity: 0, duration: 0.5 }, '+=0.1')
-        .from('.hero-trust li', { y: 14, opacity: 0, duration: 0.4, stagger: 0.08 }, '-=0.3')
+        .from('.hero-trust li, .trust-pills li', { y: 14, opacity: 0, duration: 0.4, stagger: 0.08 }, '-=0.3')
         .from('.hero-card', { y: 40, opacity: 0, scale: 0.96, duration: 0.8 }, '-=0.7');
 
       /* ---- Generic scroll reveals ---- */

@@ -340,3 +340,11 @@ export function brandedTitle(title) {
   const full = `${title} | ${business.name}`;
   return full.length <= 60 ? full : title;
 }
+
+/* ---------------- Public WhatsApp chat ----------------
+   The number customers message. This is separate from `business.whatsapp`,
+   which is where the server sends quote form alerts. */
+export const WHATSAPP_CHAT_NUMBER = '971547585760';
+export const WHATSAPP_CHAT_URL = `https://wa.me/${WHATSAPP_CHAT_NUMBER}?text=${encodeURIComponent(
+  'Hi Quick Clean, I would like a cleaning quote',
+)}`;

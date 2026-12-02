@@ -1,5 +1,7 @@
 import { rating } from '../lib/social-proof';
-import { ArrowRight, Check, ShieldCheck, Stars } from './icons';
+import { WHATSAPP_CHAT_URL } from '../lib/business';
+import { hero } from '../lib/trust';
+import { ArrowRight, Check, ShieldCheck, Stars, WhatsApp } from './icons';
 import PriceCalculator from './PriceCalculator';
 
 export default function Hero() {
@@ -25,29 +27,22 @@ export default function Hero() {
               Professional House Cleaning Services in Dubai
             </span>
           </h1>
-          <p className="hero-sub reveal-hero">
-            Book reliable home cleaning services in Dubai with vetted and insured cleaners,
-transparent upfront pricing, and a 100% satisfaction guarantee.
-If it&apos;s not perfect, we re-clean it free. Book in 60 seconds.
-          </p>
+          <p className="hero-sub reveal-hero">{hero.sub}</p>
           <div className="hero-cta reveal-hero">
             <a href="#quote" className="btn btn-primary btn-lg">
-              Get My Free Quote <ArrowRight />
+              {hero.primaryCta} <ArrowRight />
             </a>
-            <a href="#how" className="btn btn-ghost btn-lg">
-              See how it works
+            <a href={WHATSAPP_CHAT_URL} className="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+              <WhatsApp size={19} /> {hero.whatsappCta}
             </a>
           </div>
-          <ul className="hero-trust reveal-hero">
-            <li>
-              <Check /> No contracts
-            </li>
-            <li>
-              <Check /> Insured &amp; bonded
-            </li>
-            <li>
-              <Check /> Eco-friendly products
-            </li>
+          {/* Trust bar */}
+          <ul className="trust-pills reveal-hero" id="trust" aria-label="Why customers choose Quick Clean">
+            {hero.pills.map((pill) => (
+              <li key={pill}>
+                <Check size={14} /> {pill}
+              </li>
+            ))}
           </ul>
         </div>
 

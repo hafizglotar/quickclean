@@ -9,6 +9,19 @@
 
 import {
   LuArrowRight,
+  LuBriefcase,
+  LuCamera,
+  LuClipboardCheck,
+  LuClock,
+  LuFileText,
+  LuHeart,
+  LuKeyRound,
+  LuListChecks,
+  LuMapPin,
+  LuPackageSearch,
+  LuTag,
+  LuTriangleAlert,
+  LuUserCheck,
   LuBuilding2,
   LuCheck,
   LuChevronDown,
@@ -113,4 +126,29 @@ export function Logo({ light = false }) {
       </span>
     </span>
   );
+}
+
+/* ---------------- Trust section icons ----------------
+   Keys match the `icon` fields in lib/trust.js. */
+const TRUST_ICONS = {
+  home: LuHouse,
+  key: LuKeyRound,
+  briefcase: LuBriefcase,
+  building: LuBuilding2,
+  checklist: LuListChecks,
+  camera: LuCamera,
+  inspect: LuClipboardCheck,
+  report: LuFileText,
+  clock: LuClock,
+  staff: LuUserCheck,
+  map: LuMapPin,
+  found: LuPackageSearch,
+  damage: LuTriangleAlert,
+  wishlist: LuHeart,
+  price: LuTag,
+};
+
+export function TrustIcon({ name, size = 24 }) {
+  const Icon = TRUST_ICONS[name] || LuSparkles;
+  return <Icon size={size} aria-hidden="true" />;
 }
