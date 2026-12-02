@@ -739,3 +739,7 @@ p, blockquote, .section-lead { text-wrap: pretty; }
   .who-grid, .tiles { grid-template-columns: 1fr; }
   .long-step { padding: 24px 20px; }
 }
+
+/* Two more nav links: tighten the header before it wraps. */
+@media (max-width: 1240px) { .nav { gap: 18px; } .nav a { font-size: .93rem; } .header-phone span { display: none; } }
+@media (max-width: 1040px) { .nav { gap: 13px; } .nav a { font-size: .88rem; } .header-phone { display: none; } }

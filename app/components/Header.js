@@ -8,6 +8,8 @@ import { ArrowRight, ChevronDown, Logo, Phone, ServiceIcon } from './icons';
 
 const NAV = [
   { href: '/pricing', label: 'Pricing' },
+  { href: '/how-it-works', label: 'How It Works' },
+  { href: '/why-quick-clean', label: 'Why Us' },
   { href: '/guides', label: 'Guides' },
   { href: '/about', label: 'About' },
   // Only link to reviews once a real reviews section exists.

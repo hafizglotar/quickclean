@@ -25,6 +25,7 @@ import { cleanTypes, currency, priceTable, propertySizes } from '../app/lib/pric
 import { getServiceContent } from '../app/lib/services-content.js';
 import { AREAS_HUB_PATH, areas, areaPath } from '../app/lib/areas.js';
 import { GUIDES_PATH, guides, guidePath } from '../app/lib/guides.js';
+import { HOW_IT_WORKS_PATH, WHY_PATH, howItWorksPage, howWeWork, whoWeServe, whySetsApart } from '../app/lib/trust.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = path.join(ROOT, 'public');
@@ -91,6 +92,8 @@ function pagesBlock() {
     `- [Contact](${SITE_URL}/contact)`,
     `- [Areas we serve](${SITE_URL}${AREAS_HUB_PATH})`,
     `- [Cleaning guides](${SITE_URL}${GUIDES_PATH})`,
+    `- [How it works](${SITE_URL}${HOW_IT_WORKS_PATH})`,
+    `- [Why Quick Clean](${SITE_URL}${WHY_PATH})`,
   ];
   const svc = services.map((s) => `- [${s.name || s.title} in Dubai](${serviceUrl(s.slug)})`);
   const loc = areas.map((a) => `- [House Cleaning Services in ${a.name}](${areaUrl(a.slug)})`);
@@ -211,6 +214,30 @@ ${faqBlock(g.faqs)}
 `;
 }
 
+function trustSection() {
+  return `## How we work
+URL: ${SITE_URL}${HOW_IT_WORKS_PATH}
+
+${howWeWork.steps.map((s, i) => `### ${i + 1}. ${s.title}\n${s.long.join('\n\n')}`).join('\n\n')}
+
+### ${howItWorksPage.onTheDay.heading}
+${howItWorksPage.onTheDay.items.map((t, i) => `${i + 1}. ${t}`).join('\n')}
+
+FAQ:
+${faqBlock(howItWorksPage.faqs)}
+
+## What sets Quick Clean apart
+URL: ${SITE_URL}${WHY_PATH}
+
+${whySetsApart.features
+  .map((f) => `### ${f.title}\n${f.long.join('\n\n')}${f.examples ? `\n\nExamples:\n${f.examples.map((e) => `- ${e}`).join('\n')}` : ''}`)
+  .join('\n\n')}
+
+## Who we serve
+${whoWeServe.cards.map((c) => `- ${c.title}. ${c.body}`).join('\n')}
+`;
+}
+
 function buildFull() {
   return `# ${business.name} — full site content
 
@@ -241,6 +268,7 @@ ${priceTable
 The instant price checker on the home page prices a home by property type, bedrooms and
 plan from this same table, so the figure it shows always matches the published card.
 
+${trustSection()}
 ## Services
 ${services.map(serviceSection).join('\n')}
 ## Areas we serve

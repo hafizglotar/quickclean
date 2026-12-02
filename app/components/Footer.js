@@ -60,6 +60,8 @@ export default function Footer() {
         <div className="footer-col">
           <h4>Company</h4>
           <Link href="/about">About us</Link>
+          <Link href="/how-it-works">How it works</Link>
+          <Link href="/why-quick-clean">Why Quick Clean</Link>
           <Link href="/pricing">Pricing</Link>
           <Link href="/guides">Cleaning guides</Link>
           <Link href="/contact">Contact</Link>

@@ -142,7 +142,7 @@ export const sameAs = Object.values(business.social).filter((u) => u && !isPlace
    content; service and area pages carry their own `updatedAt` in
    services-content.js and areas.js. */
 export const pageUpdatedAt = {
-  home: '2026-10-25',
+  home: '2026-12-02',
   pricing: '2026-10-25',
   services: '2026-10-25',
   about: '2026-10-25',

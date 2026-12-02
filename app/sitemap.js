@@ -2,6 +2,7 @@ import { SITE_URL, services, pageUpdatedAt } from './lib/business';
 import { getServiceContent } from './lib/services-content';
 import { AREAS_HUB_PATH, areas, areaPath, areasUpdatedAt } from './lib/areas';
 import { GUIDES_PATH, guides, guidePath, guidesUpdatedAt } from './lib/guides';
+import { HOW_IT_WORKS_PATH, WHY_PATH } from './lib/trust';
 
 /* Generates /sitemap.xml.
    lastModified comes from the `updatedAt` fields in the data files rather
@@ -18,6 +19,8 @@ export default function sitemap() {
     { url: `${SITE_URL}/contact`, lastModified: date(pageUpdatedAt.contact), changeFrequency: 'yearly', priority: 0.7 },
     { url: `${SITE_URL}${AREAS_HUB_PATH}`, lastModified: date(areasUpdatedAt()), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}${GUIDES_PATH}`, lastModified: date(guidesUpdatedAt()), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}${HOW_IT_WORKS_PATH}`, lastModified: date('2026-12-02'), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}${WHY_PATH}`, lastModified: date('2026-12-02'), changeFrequency: 'monthly', priority: 0.7 },
     ...services.map((s) => ({
       url: `${SITE_URL}/services/${s.slug}`,
       lastModified: date(getServiceContent(s.slug)?.updatedAt || pageUpdatedAt.services),
