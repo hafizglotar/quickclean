@@ -1,28 +1,35 @@
 'use client';
 
 import { useState } from 'react';
-import { CircleCheck } from './icons';
+import { CircleCheck, WhatsApp } from './icons';
 
-const SERVICES = [
-  'Basic clean',
-  'Standard clean',
-  'Premium clean',
-  'Deep clean',
-  'Move in / out',
-  'Office / Commercial',
-  'Carpet & Upholstery',
-  'Window & Glass',
-];
+const PROPERTY_TYPES = ['Studio', '1 Bedroom', '2 Bedrooms', '3 Bedrooms', '4 Bedrooms', 'Villa', 'Office'];
+const FREQUENCIES = ['One off', 'Weekly', 'Fortnightly', 'Monthly', 'Per guest turnover'];
+const TIME_WINDOWS = ['Morning', 'Afternoon', 'Evening', 'Flexible'];
+const PHONE_PREFIX = '+971 ';
 
-const EMPTY = { name: '', email: '', phone: '', service: '', area: '', notes: '' };
+const EMPTY = {
+  name: '',
+  phone: PHONE_PREFIX,
+  email: '',
+  area: '',
+  propertyType: '',
+  service: '',
+  frequency: '',
+  date: '',
+  timeWindow: '',
+  notes: '',
+};
 
-export default function QuoteForm() {
+const digits = (v) => String(v).replace(/\D/g, '');
+
+/* `areas` and `services` are plain name lists passed in by the server
+   component, so the area copy is not bundled into the browser. */
+export default function QuoteForm({ areas = [], services = [], whatsappUrl }) {
   const [values, setValues] = useState(EMPTY);
   const [honeypot, setHoneypot] = useState('');
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState('idle'); // idle | sending | sent | error
-  // Which channels the server actually reached, so the confirmation can be honest.
-  const [delivered, setDelivered] = useState({ whatsapp: false, recorded: false });
 
   const update = (field) => (e) => {
     setValues((v) => ({ ...v, [field]: e.target.value }));
@@ -35,15 +42,20 @@ export default function QuoteForm() {
 
     const next = {};
     if (!values.name.trim()) next.name = true;
-    if (!/.+@.+\..+/.test(values.email)) next.email = true;
+    // Country code plus a real number: at least 11 digits for +971 numbers.
+    if (digits(values.phone).length < 11) next.phone = true;
+    if (values.email.trim() && !/.+@.+\..+/.test(values.email)) next.email = true;
+    if (!values.area) next.area = true;
+    if (!values.propertyType) next.propertyType = true;
     if (!values.service) next.service = true;
+    if (!values.frequency) next.frequency = true;
     setErrors(next);
     if (Object.keys(next).length) return;
 
     setStatus('sending');
 
-    // Our own route does the sending, so unlike a third-party endpoint we get a
-    // real status back and can tell the visitor the truth.
+    // Our own route does the sending, so we get a real status back and can
+    // tell the visitor the truth.
     try {
       const res = await fetch('/api/quote', {
         method: 'POST',
@@ -51,8 +63,6 @@ export default function QuoteForm() {
         body: JSON.stringify({ ...values, honeypot }),
       });
       if (!res.ok) throw new Error(`Quote request failed: ${res.status}`);
-      const result = await res.json().catch(() => ({}));
-      setDelivered({ whatsapp: !!result.whatsapp, recorded: !!result.recorded });
       setStatus('sent');
     } catch (err) {
       console.error(err);
@@ -62,110 +72,149 @@ export default function QuoteForm() {
 
   const sending = status === 'sending';
   const sent = status === 'sent';
+  const cls = (f) => (errors[f] ? 'invalid' : '');
+
+  const select = (field, label, options, placeholder = 'Choose') => (
+    <div className="field">
+      <label htmlFor={field}>{label}</label>
+      <select
+        id={field}
+        name={field}
+        required
+        value={values[field]}
+        onChange={update(field)}
+        aria-invalid={errors[field] || undefined}
+        className={cls(field)}
+      >
+        <option value="">{placeholder}</option>
+        {options.map((o) => (
+          <option key={o} value={o}>
+            {o}
+          </option>
+        ))}
+      </select>
+    </div>
+  );
+
+  if (sent) {
+    return (
+      <div className="quote-form quote-done" role="status">
+        <span className="quote-done-ic" aria-hidden="true">
+          <CircleCheck size={30} />
+        </span>
+        <h3>Thank you, {values.name.trim().split(' ')[0]}</h3>
+        <p>We have your request and will reply with your quote shortly.</p>
+        {whatsappUrl && (
+          <>
+            <p className="quote-done-or">Want a faster answer? Message us on WhatsApp.</p>
+            <a href={whatsappUrl} className="btn btn-whatsapp btn-block btn-lg" target="_blank" rel="noopener noreferrer">
+              <WhatsApp size={19} /> WhatsApp Us
+            </a>
+          </>
+        )}
+      </div>
+    );
+  }
 
   return (
     <form className="quote-form reveal" onSubmit={handleSubmit} noValidate>
       <h3>Get my free quote</h3>
 
       <div className="field">
-        <label htmlFor="name">Full name</label>
+        <label htmlFor="name">Name</label>
         <input
           id="name"
           name="name"
           type="text"
           required
           autoComplete="name"
-          placeholder="Jamie Rivera"
           value={values.name}
           onChange={update('name')}
           aria-invalid={errors.name || undefined}
-          className={errors.name ? 'invalid' : ''}
+          className={cls('name')}
         />
       </div>
 
       <div className="field-row">
         <div className="field">
-          <label htmlFor="email">Email</label>
-          <input
-            id="email"
-            name="email"
-            type="email"
-            required
-            autoComplete="email"
-            placeholder="you@example.com"
-            value={values.email}
-            onChange={update('email')}
-            aria-invalid={errors.email || undefined}
-            className={errors.email ? 'invalid' : ''}
-          />
-        </div>
-        <div className="field">
-          <label htmlFor="phone">
-            Phone <span>(optional)</span>
-          </label>
+          <label htmlFor="phone">Phone or WhatsApp</label>
           <input
             id="phone"
             name="phone"
             type="tel"
+            required
             autoComplete="tel"
-            placeholder="+971 50 123 4567"
+            inputMode="tel"
             value={values.phone}
             onChange={update('phone')}
+            aria-invalid={errors.phone || undefined}
+            className={cls('phone')}
+          />
+        </div>
+        <div className="field">
+          <label htmlFor="email">
+            Email <span>(optional)</span>
+          </label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autoComplete="email"
+            value={values.email}
+            onChange={update('email')}
+            aria-invalid={errors.email || undefined}
+            className={cls('email')}
           />
         </div>
       </div>
 
       <div className="field-row">
+        {select('area', 'Property Area', [...areas, 'Other'], 'Choose area')}
+        {select('propertyType', 'Property Type', PROPERTY_TYPES)}
+      </div>
+
+      <div className="field-row">
+        {select('service', 'Service Needed', services)}
+        {select('frequency', 'Frequency', FREQUENCIES)}
+      </div>
+
+      <div className="field-row">
         <div className="field">
-          <label htmlFor="service">Service</label>
-          <select
-            id="service"
-            name="service"
-            required
-            value={values.service}
-            onChange={update('service')}
-            aria-invalid={errors.service || undefined}
-            className={errors.service ? 'invalid' : ''}
-          >
-            <option value="">Choose…</option>
-            {SERVICES.map((s) => (
-              <option key={s} value={s}>
-                {s}
+          <label htmlFor="date">
+            Preferred Date <span>(optional)</span>
+          </label>
+          <input id="date" name="date" type="date" value={values.date} onChange={update('date')} />
+        </div>
+        <div className="field">
+          <label htmlFor="timeWindow">
+            Time Window <span>(optional)</span>
+          </label>
+          <select id="timeWindow" name="timeWindow" value={values.timeWindow} onChange={update('timeWindow')}>
+            <option value="">Any time</option>
+            {TIME_WINDOWS.map((o) => (
+              <option key={o} value={o}>
+                {o}
               </option>
             ))}
           </select>
-        </div>
-        <div className="field">
-          <label htmlFor="area">
-            Area / Community <span>(optional)</span>
-          </label>
-          <input
-            id="area"
-            name="area"
-            type="text"
-            autoComplete="address-level2"
-            placeholder="Dubai Marina"
-            value={values.area}
-            onChange={update('area')}
-          />
         </div>
       </div>
 
       <div className="field">
         <label htmlFor="notes">
-          Anything we should know? <span>(optional)</span>
+          Message <span>(optional)</span>
         </label>
         <textarea
           id="notes"
           name="notes"
           rows={2}
-          placeholder="Pets, parking, preferred days…"
+          placeholder="Pets, parking, access or anything else we should know"
           value={values.notes}
           onChange={update('notes')}
         />
       </div>
 
-      {/* Spam trap — real people never see it, so it must come back empty. */}
+      {/* Spam trap. Real people never see it, so it must come back empty. */}
       <input
         type="text"
         name="cd_website"
@@ -177,26 +226,30 @@ export default function QuoteForm() {
         onChange={(e) => setHoneypot(e.target.value)}
       />
 
-      <button type="submit" className="btn btn-primary btn-block btn-lg" disabled={sending || sent}>
-        {sent ? 'Request sent' : sending ? 'Sending…' : 'Send my free quote'}
-      </button>
-      <p className="form-fineprint">
-        By submitting you agree to be contacted about your quote. We never share your info.
-      </p>
-      {sent && (
-        <p className="form-success" role="status">
-          <CircleCheck size={19} />
-          <span>
-            {delivered.whatsapp
-              ? 'Thanks! Your request went straight to our WhatsApp — we’ll reply within 15 minutes.'
-              : 'Thanks! We’ve got your request — we’ll reply within 15 minutes.'}
-          </span>
+      {Object.values(errors).some(Boolean) && (
+        <p className="form-error" role="alert">
+          Please fill in the highlighted fields.
         </p>
       )}
+
+      <button type="submit" className="btn btn-primary btn-block btn-lg" disabled={sending}>
+        {sending ? 'Sending' : 'Get My Free Quote'}
+      </button>
+      <p className="form-fineprint">
+        By submitting you agree to be contacted about your quote. We never share your details.
+      </p>
       {status === 'error' && (
         <p className="form-error" role="alert">
-          Something went wrong sending your request. Please try again, or call us and we&apos;ll
-          take the details over the phone.
+          Something went wrong sending your request. Please try again, or message us on WhatsApp
+          {whatsappUrl ? (
+            <>
+              {' '}
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                here
+              </a>
+            </>
+          ) : null}
+          .
         </p>
       )}
     </form>

@@ -1,4 +1,5 @@
-import { business } from '../lib/business';
+import { business, services, WHATSAPP_CHAT_URL } from '../lib/business';
+import { areas } from '../lib/areas';
 import { Check } from './icons';
 import QuoteForm from './QuoteForm';
 
@@ -29,7 +30,11 @@ export default function QuoteSection() {
           </div>
         </div>
 
-        <QuoteForm />
+        <QuoteForm
+          areas={areas.map((a) => a.name)}
+          services={services.map((s) => s.name)}
+          whatsappUrl={WHATSAPP_CHAT_URL}
+        />
       </div>
     </section>
   );

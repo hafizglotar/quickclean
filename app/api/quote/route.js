@@ -83,7 +83,7 @@ async function sendWhatsApp(lead) {
   // Order must match the {{1}}..{{6}} placeholders in the approved template.
   const parameters = [
     param(lead.name),
-    param(lead.email),
+    param(lead.email, 'Not given'),
     param(lead.phone, 'Not given'),
     param(lead.service),
     param(lead.zip, 'Not given'),
@@ -186,12 +186,27 @@ export async function POST(request) {
     service: str(data.service),
     // The form sends `area` (Area / Community); older payloads sent `zip`.
     zip: str(data.area ?? data.zip),
-    notes: str(data.notes).slice(0, 2000),
+    notes: '',
   };
+
+  // The WhatsApp template and the CrewDesk form both have six fixed fields,
+  // so the newer form fields travel inside the notes line.
+  const extras = [
+    ['Property', str(data.propertyType)],
+    ['Frequency', str(data.frequency)],
+    ['Preferred date', str(data.date)],
+    ['Time window', str(data.timeWindow)],
+    ['Message', str(data.notes)],
+  ]
+    .filter(([, v]) => v)
+    .map(([k, v]) => `${k}: ${v}`);
+  lead.notes = extras.join('. ').slice(0, 2000);
 
   const invalid = [];
   if (!lead.name) invalid.push('name');
-  if (!/.+@.+\..+/.test(lead.email)) invalid.push('email');
+  // Phone is the required contact now; email is optional but must be valid if given.
+  if (lead.phone.replace(/\D/g, '').length < 9) invalid.push('phone');
+  if (lead.email && !/.+@.+\..+/.test(lead.email)) invalid.push('email');
   if (!lead.service) invalid.push('service');
   if (invalid.length) {
     return Response.json({ error: 'Missing or invalid fields', fields: invalid }, { status: 400 });

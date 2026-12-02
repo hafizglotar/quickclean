@@ -399,6 +399,11 @@ p, blockquote, .section-lead { text-wrap: pretty; }
 .form-fineprint { font-size: .78rem; color: var(--muted); text-align: center; margin-top: 14px; }
 .form-success { display: flex; align-items: center; justify-content: center; gap: 10px; background: var(--bg-mint); color: var(--teal-700); font-weight: 700; padding: 14px; border-radius: 12px; text-align: center; margin-top: 14px; }
 .form-success svg { flex-shrink: 0; }
+.quote-done { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.quote-done-ic { color: var(--teal-600); }
+.quote-done p { color: var(--slate); }
+.quote-done-or { margin-top: 10px; font-weight: 600; }
+.form-error a { text-decoration: underline; }
 .form-error { background: #fef2f2; color: #b91c1c; font-weight: 600; font-size: .9rem; line-height: 1.5; padding: 14px; border-radius: 12px; text-align: center; margin-top: 14px; }
 
 /* ---------- FAQ ---------- */
