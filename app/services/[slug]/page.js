@@ -16,6 +16,9 @@ import { getServiceContent } from '../../lib/services-content';
 import { servicePageGraph } from '../../lib/jsonld';
 import JsonLd from '../../components/seo/JsonLd';
 import { guidesForService } from '../../lib/guides';
+import { HowStrip } from '../../components/TrustSections';
+import { WhatsApp } from '../../components/icons';
+import { WHATSAPP_CHAT_URL } from '../../lib/business';
 
 // Pre-render one static page per service at build time.
 export function generateStaticParams() {
@@ -91,6 +94,9 @@ export default async function ServicePage({ params }) {
                 <a href="#quote" className="btn btn-primary btn-lg">
                   Get a free quote <ArrowRight />
                 </a>
+                <a href={WHATSAPP_CHAT_URL} className="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+                  <WhatsApp size={19} /> WhatsApp Us
+                </a>
                 <a href={`tel:${business.telephone}`} className="btn btn-ghost btn-lg">
                   Call {business.telephoneDisplay}
                 </a>
@@ -134,6 +140,9 @@ export default async function ServicePage({ params }) {
             </aside>
           </div>
         </section>
+
+        {/* How we work strip */}
+        <HowStrip />
 
         {/* Intro + what's included */}
         <section className="section svc-includes">

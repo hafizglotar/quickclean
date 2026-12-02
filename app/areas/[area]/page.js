@@ -17,6 +17,8 @@ import { currency, lowestPackagePrice } from '../../lib/pricing';
 import { areaPageGraph } from '../../lib/jsonld';
 import GuideCards from '../../components/GuideCards';
 import { guidesForArea } from '../../lib/guides';
+import { WhatsApp } from '../../components/icons';
+import { WHATSAPP_CHAT_URL } from '../../lib/business';
 
 /* Public URL is /cleaning-services-<area>; next.config.mjs rewrites it here
    and redirects the bare /areas/<area> path to the public one. */
@@ -103,6 +105,9 @@ export default async function AreaPage({ params }) {
             <div className="subpage-hero-cta">
               <a href="#quote" className="btn btn-primary btn-lg">
                 Get a free quote <ArrowRight />
+              </a>
+              <a href={WHATSAPP_CHAT_URL} className="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+                <WhatsApp size={19} /> WhatsApp Us
               </a>
               <a href={`tel:${business.telephone}`} className="btn btn-ghost btn-lg">
                 Call {business.telephoneDisplay}
