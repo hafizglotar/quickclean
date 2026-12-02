@@ -6,6 +6,7 @@ import './globals.css';
 import { SITE_URL, business } from './lib/business';
 import { fullGraph } from './lib/jsonld';
 import JsonLd from './components/seo/JsonLd';
+import WhatsAppButton from './components/WhatsAppButton';
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -100,6 +101,7 @@ export default function RootLayout({ children }) {
       <body>
         <JsonLd data={fullGraph()} />
         {children}
+        <WhatsAppButton />
 
         <Analytics />
         <SpeedInsights />

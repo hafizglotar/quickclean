@@ -441,6 +441,23 @@ p, blockquote, .section-lead { text-wrap: pretty; }
 }
 .sticky-cta.show { transform: translateY(0); }
 
+/* ---------- Floating WhatsApp button ---------- */
+.wa-float {
+  position: fixed; right: 20px; bottom: 20px; z-index: 60;
+  display: inline-flex; align-items: center; gap: 9px;
+  background: #25d366; color: #fff; font-weight: 700; font-size: .95rem;
+  padding: 12px 18px 12px 14px; border-radius: 999px;
+  box-shadow: 0 10px 28px -8px rgba(18, 140, 75, .55);
+  transition: transform .2s var(--ease), box-shadow .2s;
+}
+.wa-float:hover { transform: translateY(-2px); box-shadow: 0 14px 32px -8px rgba(18, 140, 75, .65); }
+.wa-float:focus-visible { outline: 3px solid var(--teal-900); outline-offset: 3px; }
+@media (max-width: 760px) {
+  /* Icon only, lifted clear of the sticky quote bar at the bottom. */
+  .wa-float { right: 14px; bottom: 86px; padding: 13px; }
+  .wa-float-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+
 /* ---------- Reveal animation base (GSAP toggles via JS; CSS is fallback) ---------- */
 .reveal, .reveal-hero-line { will-change: transform, opacity; }
 
