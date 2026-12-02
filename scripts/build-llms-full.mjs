@@ -21,7 +21,7 @@ import {
   services,
   SERVICE_AREAS,
 } from '../app/lib/business.js';
-import { cleanTypes, currency, priceTable, propertySizes } from '../app/lib/pricing.js';
+import { cleanTypes, currency, priceTable, propertySizes, STARTING_PRICE_NOTE } from '../app/lib/pricing.js';
 import { getServiceContent } from '../app/lib/services-content.js';
 import { AREAS_HUB_PATH, areas, areaPath } from '../app/lib/areas.js';
 import { GUIDES_PATH, guides, guidePath } from '../app/lib/guides.js';
@@ -76,7 +76,7 @@ function priceMatrix(sizeKeys) {
     const i = propertySizes.indexOf(size);
     return `| ${size.label} | ${cleanTypes.map((t) => fmt(t.prices[i])).join(' | ')} |`;
   });
-  return [head, sep, ...body].join('\n');
+  return [head, sep, ...body, '', STARTING_PRICE_NOTE].join('\n');
 }
 
 function faqBlock(list) {

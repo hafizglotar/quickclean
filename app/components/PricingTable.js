@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { getService } from '../lib/business';
-import { addOnSlugs, cleanTypes, currency, packages, propertySizes, STARTING_FROM } from '../lib/pricing';
+import { addOnSlugs, cleanTypes, currency, packages, propertySizes, STARTING_FROM, STARTING_PRICE_NOTE } from '../lib/pricing';
 import { ArrowRight, Check } from './icons';
 
 /* Full matrix: every clean type priced against every property size.
@@ -41,6 +41,7 @@ export function PricingMatrix({ sizes, caption }) {
           })}
         </tbody>
       </table>
+      <p className="price-matrix-note">{STARTING_PRICE_NOTE}</p>
     </div>
   );
 }

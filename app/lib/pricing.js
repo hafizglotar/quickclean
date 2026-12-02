@@ -124,6 +124,11 @@ export function servicePrice(slug) {
    label for it, so the wording cannot drift between components. */
 export const STARTING_FROM = 'Starting from';
 
+/* Shown under every price table, so a starting price and the fixed price
+   promise elsewhere on the site do not contradict each other. */
+export const STARTING_PRICE_NOTE =
+  'Prices shown are starting prices. Your quote confirms the fixed price for your home before you book.';
+
 /** "Starting from AED 200" / "Custom quote". */
 export function fromLabel(price) {
   return price ? `${STARTING_FROM} ${currency.format(price)}` : 'Custom quote';
