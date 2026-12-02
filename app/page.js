@@ -20,7 +20,7 @@ import JsonLd from './components/seo/JsonLd';
 import GuideCards from './components/GuideCards';
 import { ArrowRight } from './components/icons';
 import { GUIDES_PATH, guides } from './lib/guides';
-import { HowWeWork, WhoWeServe } from './components/TrustSections';
+import { HowWeWork, SetsApart, WhoWeServe } from './components/TrustSections';
 
 export default function Home() {
   return (
@@ -29,14 +29,16 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        {/* Trust layer, above pricing: who we serve, how we work, what sets us apart */}
         <WhoWeServe />
         <HowWeWork />
+        <SetsApart />
+        <Pricing />
         <TrustBar />
         <Stats />
         <Services />
         <WhyUs />
         <HowItWorks />
-        <Pricing />
         <Reviews />
         <GoogleReviews />
         <QuoteSection />
