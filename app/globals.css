@@ -674,3 +674,63 @@ p, blockquote, .section-lead { text-wrap: pretty; }
   * { scroll-behavior: auto !important; }
   .reveal, .reveal-hero, .reveal-hero-line { opacity: 1 !important; transform: none !important; }
 }
+
+/* ---------- Trust and conversion layer ---------- */
+.trust-ic { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: var(--bg-mint); color: var(--teal-700); flex-shrink: 0; }
+.head-link { display: inline-flex; align-items: center; gap: 6px; color: var(--teal-700); font-weight: 700; }
+.head-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.who { background: var(--bg-soft); }
+.who-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.who-card { display: flex; flex-direction: column; gap: 12px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 22px; transition: transform .25s var(--ease), box-shadow .25s, border-color .25s; }
+.who-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: transparent; }
+.who-card h3 { font-size: 1.1rem; letter-spacing: -.02em; line-height: 1.25; }
+.who-card p { color: var(--slate); font-size: .96rem; flex: 1; }
+.who-link { display: inline-flex; align-items: center; gap: 6px; color: var(--teal-700); font-weight: 700; font-size: .92rem; }
+
+.timeline { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; position: relative; list-style: none; }
+.timeline::before { content: ''; position: absolute; left: 22px; right: 22px; top: 22px; height: 2px; background: var(--line); }
+.timeline-step { position: relative; }
+.timeline-num { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--teal-600); color: #fff; font-weight: 800; box-shadow: 0 0 0 6px #fff; flex-shrink: 0; }
+.timeline-step h3 { font-size: 1.05rem; letter-spacing: -.02em; line-height: 1.25; margin: 16px 0 8px; }
+.timeline-step p { color: var(--slate); font-size: .94rem; }
+
+.sets-apart { background: var(--bg-soft); }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.tile { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; }
+.tile h3 { font-size: 1.1rem; letter-spacing: -.02em; margin: 14px 0 6px; }
+.tile p { color: var(--slate); font-size: .96rem; }
+
+.how-strip { border-block: 1px solid var(--line); background: var(--bg-soft); padding: 16px 0; }
+.how-strip .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
+.how-strip-list { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.how-strip-list li { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; font-size: .9rem; color: var(--slate); }
+.how-strip-list svg { color: var(--teal-600); flex-shrink: 0; }
+
+.long-steps { display: grid; gap: 22px; max-width: 860px; list-style: none; }
+.long-step { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 28px; }
+.long-step-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.long-step-head h2 { font-size: clamp(1.25rem, 2.4vw, 1.55rem); letter-spacing: -.02em; line-height: 1.2; }
+.long-step-head .timeline-num { box-shadow: none; }
+.wishlist-title { font-size: 1.05rem; margin: 22px 0 10px; }
+.wishlist, .day-list { color: var(--slate); line-height: 1.7; padding-left: 22px; }
+.wishlist { list-style: disc; }
+.day-list { list-style: decimal; max-width: 780px; }
+.wishlist li + li, .day-list li + li { margin-top: 8px; }
+.wishlist li::marker, .day-list li::marker { color: var(--teal-700); font-weight: 700; }
+.on-the-day { background: var(--bg-soft); }
+
+@media (max-width: 980px) {
+  .who-grid { grid-template-columns: repeat(2, 1fr); }
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+  .timeline { grid-template-columns: 1fr; gap: 0; }
+  .timeline::before { left: 21px; right: auto; top: 22px; bottom: 22px; width: 2px; height: auto; }
+  .timeline-step { display: grid; grid-template-columns: 44px 1fr; column-gap: 16px; padding-bottom: 24px; }
+  .timeline-step .timeline-num { grid-row: span 2; }
+  .timeline-step h3 { margin: 8px 0 6px; }
+  .timeline-step p { grid-column: 2; }
+}
+@media (max-width: 760px) {
+  .who-grid, .tiles { grid-template-columns: 1fr; }
+  .long-step { padding: 24px 20px; }
+}
