@@ -101,6 +101,7 @@ export function Stars({ size = 15, label = '5 out of 5 stars', decorative = fals
 // Keyed by the `icon` field on each service in lib/business.js.
 const SERVICE_ICONS = {
   home: LuHouse,
+  key: LuKeyRound,
   sparkle: LuSparkles,
   box: LuPackage,
   building: LuBuilding2,

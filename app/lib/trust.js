@@ -41,8 +41,8 @@ export const whoWeServe = {
       icon: 'key',
       title: 'Airbnb and Holiday Home Hosts',
       body: `Tight checkout to check in windows are our normal day. Linen change, restocking and a photo report before your next guest arrives.`,
-      href: '/guides/holiday-home-turnover-cleaning-dubai',
-      linkLabel: 'Holiday home turnover guide',
+      href: '/services/holiday-home-cleaning',
+      linkLabel: 'Holiday home and Airbnb cleaning',
     },
     {
       icon: 'briefcase',

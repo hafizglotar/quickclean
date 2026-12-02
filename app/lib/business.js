@@ -166,6 +166,14 @@ export const services = [
     price: servicePrice('residential-cleaning'),
   },
   {
+    slug: 'holiday-home-cleaning',
+    icon: 'key',
+    title: 'Holiday Home Cleaning',
+    name: 'Holiday Home and Airbnb Cleaning',
+    desc: 'Turnover cleaning for Airbnb and holiday homes in Dubai, with linen change, restocking and a photo report before the next guest.',
+    price: servicePrice('holiday-home-cleaning'),
+  },
+  {
     slug: 'deep-cleaning',
     icon: 'sparkle',
     title: 'Deep Cleaning',
@@ -266,6 +274,10 @@ export const faqs = [
   {
     q: 'How much does house cleaning cost with Quick Clean?',
     a: `Every plan is a flat rate by unit type. Basic starts at ${currency.format(startingPrices.basic)} for a studio or one bedroom apartment, Standard at ${currency.format(startingPrices.standard)} and Premium at ${currency.format(startingPrices.premium)}, and the pricing page lists every unit type from a studio up to a six bedroom villa. Deep cleans and move in or move out cleans are quoted for your property before you book.`,
+  },
+  {
+    q: 'Do you clean Airbnb and holiday homes between guests?',
+    a: `Yes. Holiday home and Airbnb turnover cleaning is one of our main services. We clean between check out and check in, change the linen, restock the supplies and send you photos before the next guest arrives. Turnovers start at ${currency.format(startingPrices.basic)} for a studio or one bedroom apartment.`,
   },
   {
     q: 'Which areas do you serve?',

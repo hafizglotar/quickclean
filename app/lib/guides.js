@@ -503,7 +503,7 @@ export const guides = [
         a: `Same day and next day slots are often available. For a busy listing, tell us your bookings as they come in so each turnover is scheduled early.`,
       },
     ],
-    services: ['residential-cleaning', 'deep-cleaning', 'carpet-upholstery-cleaning'],
+    services: ['holiday-home-cleaning', 'deep-cleaning', 'carpet-upholstery-cleaning'],
   },
 
   {
@@ -581,7 +581,7 @@ export const guides = [
         a: `No. Most customers leave access instructions and come home to a clean house. You are welcome to be there if you prefer.`,
       },
     ],
-    services: ['residential-cleaning', 'office-commercial-cleaning'],
+    services: ['residential-cleaning', 'holiday-home-cleaning', 'office-commercial-cleaning'],
   },
 
   {

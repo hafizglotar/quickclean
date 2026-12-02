@@ -30,6 +30,7 @@ export default function Footer() {
         <div className="footer-col">
           <h4>Services</h4>
           <Link href="/services/residential-cleaning">Residential</Link>
+          <Link href="/services/holiday-home-cleaning">Holiday home and Airbnb</Link>
           <Link href="/services/deep-cleaning">Deep cleaning</Link>
           <Link href="/services/move-in-move-out-cleaning">Move in / out</Link>
           <Link href="/services/office-commercial-cleaning">Office &amp; commercial</Link>

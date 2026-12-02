@@ -48,6 +48,55 @@ export const serviceContent = {
     ],
   },
 
+  'holiday-home-cleaning': {
+    updatedAt: '2026-12-02',
+    serviceType: 'Holiday Home and Airbnb Cleaning',
+    metaDescription: `Airbnb and holiday home cleaning in Dubai from ${fmt(startingPrices.basic)} per turnover. Linen change, restocking and a photo report before your next guest.`,
+    subhead:
+      'Turnover cleaning for Airbnb, holiday homes and short stay apartments in Dubai. We clean between guests, change the linen, restock the supplies and send you photos before the next check in.',
+    intro: `Quick Clean provides holiday home cleaning in Dubai for Airbnb hosts, holiday home operators and property managers. Every turnover follows a checklist written for your unit and is inspected before we mark it done. You get photos of each room on WhatsApp, with a note of anything a guest left behind or damaged. Prices are a flat rate per turnover by unit size, so you know the cost of every booking in advance.`,
+    turnaround: 'Same day turnovers between guests',
+    showPriceTable: true,
+    priceTableLead: `Every price is per turnover and depends on the unit type and the plan. Basic covers cleaning and laundry with your own linens and supplies. Standard adds our cleaning supplies. Premium is the full service, with linens, laundry, supplies and guest amenities provided by us.`,
+    includes: [
+      'Full clean of the kitchen, bathrooms, bedrooms and living areas',
+      'Beds stripped and remade with fresh linen',
+      'Towels and bath mats replaced',
+      'Toiletries, kitchen basics and guest supplies restocked',
+      'Dishes washed and put away, fridge and bins emptied',
+      'Balcony swept and outdoor furniture wiped',
+      'Lost property and damage photographed and reported the same day',
+      'Photos of every room sent to you on WhatsApp',
+    ],
+    idealFor: ['Airbnb and short stay hosts', 'Holiday home operators', 'Property managers with several units'],
+    faqs: [
+      {
+        q: 'How much does Airbnb and holiday home cleaning cost in Dubai?',
+        a: `It is a flat rate per turnover by unit size. A studio or one bedroom apartment costs ${fmt(startingPrices.basic)} on the Basic plan, ${fmt(startingPrices.standard)} on Standard and ${fmt(startingPrices.premium)} on Premium. The table on this page shows every unit type up to a six bedroom villa.`,
+      },
+      {
+        q: 'Can you clean between a check out and a check in on the same day?',
+        a: 'Yes. Same day turnovers are what this service is for. Tell us the check out and check in times when you book. For a short gap we send enough cleaners to finish inside the window, and we confirm we can do it before you rely on it.',
+      },
+      {
+        q: 'Do you provide the linens, towels and guest amenities?',
+        a: 'On the Premium plan we provide the linens, the laundry, the cleaning supplies and the guest amenities. On Standard we bring the cleaning supplies and you provide the linens. On Basic you provide both and we do the cleaning and the laundry.',
+      },
+      {
+        q: 'What happens if a guest leaves something behind or damages the unit?',
+        a: 'We photograph it where we find it and report it to you the same day. That gives you a dated record you can use to return the item or to raise a claim with the booking platform.',
+      },
+      {
+        q: 'Which areas do you cover for holiday home cleaning?',
+        a: 'We cover holiday homes across Dubai, including Dubai Marina, Downtown Dubai, Business Bay, Palm Jumeirah, JLT, JVC and Dubai Hills Estate, as well as Sharjah and Ajman. The same prices apply in every area.',
+      },
+      {
+        q: 'Can you manage cleaning for several units?',
+        a: 'Yes. Property managers and operators with several units get the same checklist and the same standard on every property, with one contact and a report for each clean.',
+      },
+    ],
+  },
+
   'deep-cleaning': {
     updatedAt: '2026-10-25',
     serviceType: 'Deep Cleaning',

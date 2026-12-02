@@ -49,7 +49,7 @@ export function Services() {
           <h2>Professional Home Cleaning Services in Dubai</h2>
             <p className="section-lead">
           Choose from reliable home cleaning services in Dubai tailored to your needs,
-          including regular, deep, move-in/move-out, and commercial cleaning.
+          including regular, holiday home and Airbnb, deep, move-in/move-out, and commercial cleaning.
            </p>
         </div>
 

@@ -12,7 +12,7 @@ import JsonLd from '../components/seo/JsonLd';
 import { ArrowRight } from '../components/icons';
 
 const title = `Cleaning Services in ${business.address.city}, ${business.address.region}`;
-const description = `Every cleaning service from Quick Clean in ${business.address.city}: residential, deep, move out, office, carpet and window cleaning, at flat upfront prices.`;
+const description = `Every cleaning service from Quick Clean in ${business.address.city}: residential, holiday home, deep, move out, office, carpet and window cleaning, at flat upfront prices.`;
 
 export const metadata = {
   title,
@@ -41,7 +41,7 @@ export default function ServicesIndex() {
             <h1>{title}</h1>
             <p className="section-lead">
               Quick Clean provides professional home and office cleaning services in Dubai,
-  including residential cleaning, deep cleaning, move-in and move-out cleaning,
+  including residential cleaning, holiday home and Airbnb cleaning, deep cleaning, move-in and move-out cleaning,
   carpet and upholstery cleaning, and window cleaning.
             </p>
             <div className="subpage-hero-cta">

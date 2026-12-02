@@ -94,6 +94,7 @@ export const priceTable = [
   { key: 'basic', name: 'Basic cleaning', from: startingPrices.basic },
   { key: 'standard', name: 'Standard cleaning', from: startingPrices.standard },
   { key: 'premium', name: 'Premium cleaning', from: startingPrices.premium },
+  { key: 'holidayHome', name: 'Holiday home and Airbnb cleaning', from: startingPrices.basic },
   { key: 'deep', name: 'Deep cleaning', from: startingPrices.deep },
   { key: 'moveInOut', name: 'Move in / move out cleaning', from: startingPrices.moveInOut },
   { key: 'carpetUpholstery', name: 'Carpet & upholstery cleaning', from: startingPrices.carpetUpholstery },
@@ -104,6 +105,8 @@ export const priceTable = [
 /* Which starting price each service page advertises, by URL slug. */
 export const servicePriceKeys = {
   'residential-cleaning': 'basic',
+  // Holiday home turnovers are sold on the same three plans, so they start at Basic.
+  'holiday-home-cleaning': 'basic',
   'deep-cleaning': 'deep',
   'move-in-move-out-cleaning': 'moveInOut',
   'office-commercial-cleaning': 'office',

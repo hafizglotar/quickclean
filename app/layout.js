@@ -25,7 +25,7 @@ const GA_ID = 'G-B8VTY7HQFH';
 
 const title = `House Cleaning Services in Dubai | Quick Clean`;
 const description =
-  'Professional house cleaning in Dubai. Book residential, deep, move out and office cleaning with flat upfront prices and a satisfaction guarantee.';
+  'Professional house and holiday home cleaning in Dubai. Book home, Airbnb turnover, deep, move out and office cleaning at flat upfront prices.';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),

@@ -17,6 +17,7 @@ import { servicePageGraph } from '../../lib/jsonld';
 import JsonLd from '../../components/seo/JsonLd';
 import { guidesForService } from '../../lib/guides';
 import { HowStrip } from '../../components/TrustSections';
+import { PricingMatrix } from '../../components/PricingTable';
 import { WhatsApp } from '../../components/icons';
 import { WHATSAPP_CHAT_URL } from '../../lib/business';
 
@@ -173,6 +174,22 @@ export default async function ServicePage({ params }) {
             </div>
           </div>
         </section>
+
+        {/* Price table, for services sold on the three plans */}
+        {content.showPriceTable && (
+          <section className="section price-by-size" id="prices">
+            <div className="container">
+              <div className="section-head reveal">
+                <span className="kicker">Prices</span>
+                <h2>{svc.name} Prices in Dubai by Unit Type</h2>
+                <p className="section-lead">{content.priceTableLead}</p>
+              </div>
+              <div className="reveal">
+                <PricingMatrix caption={`${svc.name} prices in Dubai by plan and unit type, in ${currency.code}`} />
+              </div>
+            </div>
+          </section>
+        )}
 
         <WhyUs />
         <HowItWorks />
